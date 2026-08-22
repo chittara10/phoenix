@@ -1,0 +1,4188 @@
+[
+  {
+    "id": "ssc-cgl",
+    "name": "SSC Combined Graduate Level Examination",
+    "short_name": "SSC CGL",
+    "conducting_organization": "Staff Selection Commission (SSC)",
+    "category": "SSC",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Quantitative Aptitude",
+        "weightage": "25% Tier-1 / 30% Tier-2",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Number System",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Divisibility",
+              "Remainder Theorem",
+              "LCM & HCF",
+              "Fractions",
+              "Surds & Indices"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentage",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Concept of %",
+              "Successive Percentage",
+              "Population Problems",
+              "Price-Consumption"
+            ]
+          },
+          {
+            "id": "quant-profit-loss",
+            "name": "Profit, Loss and Discount",
+            "canonical_id": "quant_profit_loss",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Cost/Selling Price",
+              "Marked Price",
+              "Dishonest Dealer",
+              "Successive Discounts"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio and Proportion",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Basic Ratios",
+              "Proportions",
+              "Ages",
+              "Partnership"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time and Work & Pipes",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Efficiency",
+              "Alternate Days",
+              "Wages",
+              "Pipes and Cisterns"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Speed, Time and Distance",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Relative Speed",
+              "Trains",
+              "Boats and Streams",
+              "Races"
+            ]
+          },
+          {
+            "id": "quant-simple-compound-interest",
+            "name": "Simple & Compound Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 6,
+            "subtopics": [
+              "SI Formulas",
+              "CI Annual/Half-Yearly",
+              "Difference SI & CI",
+              "Installments"
+            ]
+          },
+          {
+            "id": "quant-algebra",
+            "name": "Algebra & Polynomials",
+            "canonical_id": "quant_algebra",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Identities",
+              "Linear Equations",
+              "Quadratic Equations",
+              "Maxima & Minima"
+            ]
+          },
+          {
+            "id": "quant-geometry",
+            "name": "Geometry",
+            "canonical_id": "quant_geometry",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Lines & Angles",
+              "Triangles & Congruence",
+              "Circles & Tangents",
+              "Quadrilaterals"
+            ]
+          },
+          {
+            "id": "quant-mensuration",
+            "name": "Mensuration (2D & 3D)",
+            "canonical_id": "quant_mensuration",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Perimeter & Area",
+              "Cylinder, Cone, Sphere",
+              "Prism & Pyramid",
+              "Frustum"
+            ]
+          },
+          {
+            "id": "quant-trigonometry",
+            "name": "Trigonometry & Heights/Distances",
+            "canonical_id": "quant_trigonometry",
+            "estimated_hours": 9,
+            "subtopics": [
+              "Trig Identities",
+              "Values Table",
+              "Heights and Distances"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Data Interpretation",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Bar Graphs",
+              "Pie Charts",
+              "Line Graphs",
+              "Tables"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "General Intelligence & Reasoning",
+        "weightage": "25% Tier-1 / 30% Tier-2",
+        "topics": [
+          {
+            "id": "reasoning-analogy",
+            "name": "Analogy & Classification",
+            "canonical_id": "reasoning_analogy",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Word Analogy",
+              "Number Analogy",
+              "Odd One Out"
+            ]
+          },
+          {
+            "id": "reasoning-series",
+            "name": "Number & Alphabet Series",
+            "canonical_id": "reasoning_series",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Missing Numbers",
+              "Letter Patterns",
+              "Continuous Series"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Coding-Decoding",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Letter Shifting",
+              "Symbol Coding",
+              "Matrix Coding"
+            ]
+          },
+          {
+            "id": "reasoning-blood-relations",
+            "name": "Blood Relations",
+            "canonical_id": "reasoning_blood_relations",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Family Tree",
+              "Coded Relations",
+              "Pointing to a Photograph"
+            ]
+          },
+          {
+            "id": "reasoning-direction-sense",
+            "name": "Direction Sense Test",
+            "canonical_id": "reasoning_direction_sense",
+            "estimated_hours": 3,
+            "subtopics": [
+              "Cardinal Directions",
+              "Shadows",
+              "Turns and Angles"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Syllogism",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Venn Diagrams",
+              "2-Statement Syllogism",
+              "Possibility Cases"
+            ]
+          },
+          {
+            "id": "reasoning-non-verbal",
+            "name": "Non-Verbal Reasoning",
+            "canonical_id": "reasoning_non_verbal",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Mirror & Water Images",
+              "Paper Folding & Cutting",
+              "Embedded Figures",
+              "Dice & Cubes"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "Logical & Critical Reasoning",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Statement & Assumption",
+              "Statement & Conclusion",
+              "Course of Action"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "name": "English Language & Comprehension",
+        "weightage": "25% Tier-1 / 35% Tier-2",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Reading Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Passage Inference",
+              "Tone & Title",
+              "Fact Based Qs"
+            ]
+          },
+          {
+            "id": "english-grammar-errors",
+            "name": "Grammar & Spotting Errors",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Subject-Verb Agreement",
+              "Tenses",
+              "Prepositions",
+              "Modifiers"
+            ]
+          },
+          {
+            "id": "english-cloze-test",
+            "name": "Cloze Test & Fill in the Blanks",
+            "canonical_id": "english_cloze_test",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Contextual Fillers",
+              "Prepositional Fit"
+            ]
+          },
+          {
+            "id": "english-vocabulary",
+            "name": "Synonyms, Antonyms & Idioms",
+            "canonical_id": "english_vocabulary",
+            "estimated_hours": 12,
+            "subtopics": [
+              "One Word Substitution",
+              "Idioms & Phrases",
+              "Spelling Rules"
+            ]
+          },
+          {
+            "id": "english-active-passive",
+            "name": "Active/Passive Voice & Narration",
+            "canonical_id": "english_voice_narration",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Direct/Indirect Speech",
+              "Voice Conversions"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ga",
+        "name": "General Awareness",
+        "weightage": "25% Tier-1 / 15% Tier-2",
+        "topics": [
+          {
+            "id": "ga-indian-polity",
+            "name": "Indian Polity & Constitution",
+            "canonical_id": "ga_indian_polity",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Fundamental Rights",
+              "Articles & Amendments",
+              "Parliament & Judiciary"
+            ]
+          },
+          {
+            "id": "ga-history",
+            "name": "Indian History & Culture",
+            "canonical_id": "ga_indian_history",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Ancient India",
+              "Medieval Era",
+              "Freedom Struggle",
+              "Art & Architecture"
+            ]
+          },
+          {
+            "id": "ga-geography",
+            "name": "Physical & Indian Geography",
+            "canonical_id": "ga_geography",
+            "estimated_hours": 10,
+            "subtopics": [
+              "River Systems",
+              "Climate & Soil",
+              "Minerals & Industries"
+            ]
+          },
+          {
+            "id": "ga-economics",
+            "name": "Basic Indian Economy",
+            "canonical_id": "ga_economics",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Inflation & GDP",
+              "Monetary Policy",
+              "Budget & Five Year Plans"
+            ]
+          },
+          {
+            "id": "ga-science",
+            "name": "General Science (Phy, Chem, Bio)",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Physics Laws",
+              "Chemical Compounds",
+              "Human Physiology & Diseases"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Affairs & Static GK",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Awards & Honors",
+              "Sports",
+              "Govt Schemes",
+              "Books & Authors"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 18,
+      "max_age": 32,
+      "special_conditions": "Bachelor's Degree from a recognized University in any discipline. Age relaxation applicable for reserved categories."
+    },
+    "age_requirements": "18 to 32 years (post-dependent, general category)",
+    "application_information": "Annual online application via ssc.gov.in. Application fee Rs. 100 (Exempted for Women/SC/ST).",
+    "application_deadline": "2026-09-24",
+    "exam_date": "2026-11-15",
+    "official_source": "https://ssc.gov.in",
+    "syllabus_source": "Official SSC CGL Notification & Syllabus Guidelines",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "ssc-chsl",
+    "name": "SSC Combined Higher Secondary Level Examination",
+    "short_name": "SSC CHSL",
+    "conducting_organization": "Staff Selection Commission (SSC)",
+    "category": "SSC",
+    "education_level": "12th",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Quantitative Aptitude",
+        "weightage": "25% Tier-1 / 30% Tier-2",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Number System",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Divisibility",
+              "LCM & HCF",
+              "Fractions"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentage",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Basic %",
+              "Successive %"
+            ]
+          },
+          {
+            "id": "quant-profit-loss",
+            "name": "Profit and Loss",
+            "canonical_id": "quant_profit_loss",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Discounts",
+              "Cost & Selling Price"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio and Proportion",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Ages",
+              "Partnership"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time and Work",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Efficiency",
+              "Pipes and Cisterns"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Speed, Time and Distance",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Trains",
+              "Boats"
+            ]
+          },
+          {
+            "id": "quant-simple-compound-interest",
+            "name": "Simple & Compound Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 6,
+            "subtopics": [
+              "SI",
+              "CI"
+            ]
+          },
+          {
+            "id": "quant-algebra",
+            "name": "Basic Algebra",
+            "canonical_id": "quant_algebra",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Linear Equations",
+              "Algebraic Identities"
+            ]
+          },
+          {
+            "id": "quant-geometry",
+            "name": "Basic Geometry",
+            "canonical_id": "quant_geometry",
+            "estimated_hours": 9,
+            "subtopics": [
+              "Triangles",
+              "Circles",
+              "Chords"
+            ]
+          },
+          {
+            "id": "quant-mensuration",
+            "name": "Mensuration (2D/3D)",
+            "canonical_id": "quant_mensuration",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Area & Volume formulas"
+            ]
+          },
+          {
+            "id": "quant-trigonometry",
+            "name": "Basic Trigonometry",
+            "canonical_id": "quant_trigonometry",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Identities",
+              "Heights & Distances"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Data Interpretation",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Tables",
+              "Pie Charts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "General Intelligence",
+        "weightage": "25% Tier-1",
+        "topics": [
+          {
+            "id": "reasoning-analogy",
+            "name": "Analogy & Classification",
+            "canonical_id": "reasoning_analogy",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Semantic & Number Analogy"
+            ]
+          },
+          {
+            "id": "reasoning-series",
+            "name": "Series Completion",
+            "canonical_id": "reasoning_series",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Number and Alphabet Series"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Coding-Decoding",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Letter and Matrix Coding"
+            ]
+          },
+          {
+            "id": "reasoning-blood-relations",
+            "name": "Blood Relations",
+            "canonical_id": "reasoning_blood_relations",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Family Relations"
+            ]
+          },
+          {
+            "id": "reasoning-direction-sense",
+            "name": "Direction Sense",
+            "canonical_id": "reasoning_direction_sense",
+            "estimated_hours": 3,
+            "subtopics": [
+              "Cardinal Turns"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Syllogism",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Venn Logic"
+            ]
+          },
+          {
+            "id": "reasoning-non-verbal",
+            "name": "Non-Verbal Patterns",
+            "canonical_id": "reasoning_non_verbal",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Mirror Images",
+              "Paper Folding"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "name": "English Language",
+        "weightage": "25% Tier-1",
+        "topics": [
+          {
+            "id": "english-grammar-errors",
+            "name": "Spotting Errors & Sentence Improvement",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Grammar Rules"
+            ]
+          },
+          {
+            "id": "english-cloze-test",
+            "name": "Cloze Passage",
+            "canonical_id": "english_cloze_test",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Passage fill-in"
+            ]
+          },
+          {
+            "id": "english-vocabulary",
+            "name": "Synonyms, Antonyms, Idioms",
+            "canonical_id": "english_vocabulary",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Vocab & Idioms"
+            ]
+          },
+          {
+            "id": "english-reading-comp",
+            "name": "Comprehension Passage",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Reading & Analysis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ga",
+        "name": "General Awareness",
+        "weightage": "25% Tier-1",
+        "topics": [
+          {
+            "id": "ga-indian-polity",
+            "name": "Indian Polity",
+            "canonical_id": "ga_indian_polity",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Constitution Basics"
+            ]
+          },
+          {
+            "id": "ga-history",
+            "name": "History & Culture",
+            "canonical_id": "ga_indian_history",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Modern History"
+            ]
+          },
+          {
+            "id": "ga-geography",
+            "name": "Geography",
+            "canonical_id": "ga_geography",
+            "estimated_hours": 8,
+            "subtopics": [
+              "India & World"
+            ]
+          },
+          {
+            "id": "ga-science",
+            "name": "General Science",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Physics, Chemistry, Biology"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Affairs",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 8,
+            "subtopics": [
+              "National Events"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "12th",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 18,
+      "max_age": 27,
+      "special_conditions": "Must have passed 12th Standard or equivalent from a recognized board."
+    },
+    "age_requirements": "18 to 27 years",
+    "application_information": "Online via ssc.gov.in for DEO, LDC, and JSA posts.",
+    "application_deadline": "2026-08-30",
+    "exam_date": "2026-10-20",
+    "official_source": "https://ssc.gov.in",
+    "syllabus_source": "SSC CHSL Official Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "ssc-mts",
+    "name": "SSC Multi-Tasking Staff & Havaldar",
+    "short_name": "SSC MTS",
+    "conducting_organization": "Staff Selection Commission (SSC)",
+    "category": "SSC",
+    "education_level": "10th",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Numerical and Mathematical Ability",
+        "weightage": "20 Questions",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Integers and Whole Numbers",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 6,
+            "subtopics": [
+              "LCM & HCF",
+              "Decimals",
+              "Fractions"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentage",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Percentage calculations"
+            ]
+          },
+          {
+            "id": "quant-profit-loss",
+            "name": "Profit and Loss",
+            "canonical_id": "quant_profit_loss",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Profit, Loss, Discount"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio and Proportions",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Direct and Inverse Ratio"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time and Work",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Work and Wages"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Distance and Time",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Speed and Distance"
+            ]
+          },
+          {
+            "id": "quant-interest",
+            "name": "Simple Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 4,
+            "subtopics": [
+              "SI formulas"
+            ]
+          },
+          {
+            "id": "quant-mensuration",
+            "name": "Lines and 2D Shapes",
+            "canonical_id": "quant_mensuration",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Area and Perimeter"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "Reasoning Ability and Problem Solving",
+        "weightage": "20 Questions",
+        "topics": [
+          {
+            "id": "reasoning-series",
+            "name": "Alphanumeric Series",
+            "canonical_id": "reasoning_series",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Patterns"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Coding and Decoding",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Simple substitution"
+            ]
+          },
+          {
+            "id": "reasoning-analogy",
+            "name": "Analogy",
+            "canonical_id": "reasoning_analogy",
+            "estimated_hours": 3,
+            "subtopics": [
+              "Word and Number Analogy"
+            ]
+          },
+          {
+            "id": "reasoning-direction-sense",
+            "name": "Directions",
+            "canonical_id": "reasoning_direction_sense",
+            "estimated_hours": 3,
+            "subtopics": [
+              "Simple directions"
+            ]
+          },
+          {
+            "id": "reasoning-non-verbal",
+            "name": "Non-Verbal / Figures",
+            "canonical_id": "reasoning_non_verbal",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Diagrams"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "name": "English Language and Comprehension",
+        "weightage": "25 Questions",
+        "topics": [
+          {
+            "id": "english-grammar",
+            "name": "Basic English Grammar",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Parts of speech",
+              "Sentence structure"
+            ]
+          },
+          {
+            "id": "english-vocabulary",
+            "name": "Synonyms, Antonyms, Spellings",
+            "canonical_id": "english_vocabulary",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Simple vocabulary"
+            ]
+          },
+          {
+            "id": "english-reading-comp",
+            "name": "Simple Reading Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Short paragraph comprehension"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ga",
+        "name": "General Awareness",
+        "weightage": "25 Questions",
+        "topics": [
+          {
+            "id": "ga-indian-history",
+            "name": "History & Culture",
+            "canonical_id": "ga_indian_history",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Basic Indian History"
+            ]
+          },
+          {
+            "id": "ga-geography",
+            "name": "Geography",
+            "canonical_id": "ga_geography",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Indian Geography"
+            ]
+          },
+          {
+            "id": "ga-indian-polity",
+            "name": "Civics & Constitution",
+            "canonical_id": "ga_indian_polity",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Indian Constitution"
+            ]
+          },
+          {
+            "id": "ga-general-science",
+            "name": "General Science (10th Std)",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Basic Science"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Affairs",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 6,
+            "subtopics": [
+              "National GK"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "10th",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 18,
+      "max_age": 25,
+      "special_conditions": "10th Class (Matriculation) pass from recognized Board. Certain posts max age up to 27."
+    },
+    "age_requirements": "18 to 25 / 27 years",
+    "application_information": "Online via ssc.gov.in. No negative marking in Session-1.",
+    "application_deadline": "2026-10-15",
+    "exam_date": "2026-12-05",
+    "official_source": "https://ssc.gov.in",
+    "syllabus_source": "SSC MTS Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "ssc-cpo",
+    "name": "SSC Central Police Organization (Sub-Inspector in Delhi Police & CAPF)",
+    "short_name": "SSC CPO",
+    "conducting_organization": "Staff Selection Commission (SSC)",
+    "category": "SSC",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Quantitative Aptitude",
+        "weightage": "50 Questions Paper-1",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Number System & Computation",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Whole numbers",
+              "Decimals",
+              "Fractions"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentages",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Percentage calculations"
+            ]
+          },
+          {
+            "id": "quant-profit-loss",
+            "name": "Profit and Loss",
+            "canonical_id": "quant_profit_loss",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Discount & Profit"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio & Proportion",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Ages",
+              "Partnership"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time & Work",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Work Efficiency"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Time and Distance",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Speed and Trains"
+            ]
+          },
+          {
+            "id": "quant-interest",
+            "name": "Simple & Compound Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Interest formulas"
+            ]
+          },
+          {
+            "id": "quant-algebra",
+            "name": "Basic Algebra",
+            "canonical_id": "quant_algebra",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Polynomials",
+              "Identities"
+            ]
+          },
+          {
+            "id": "quant-geometry",
+            "name": "Geometry & Mensuration",
+            "canonical_id": "quant_geometry",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Circles",
+              "Triangles",
+              "2D/3D Solids"
+            ]
+          },
+          {
+            "id": "quant-trigonometry",
+            "name": "Trigonometric Ratios",
+            "canonical_id": "quant_trigonometry",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Heights and Distances",
+              "Trig Formulas"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "General Intelligence & Reasoning",
+        "weightage": "50 Questions Paper-1",
+        "topics": [
+          {
+            "id": "reasoning-analogy",
+            "name": "Analogies & Similarities",
+            "canonical_id": "reasoning_analogy",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Verbal and Figure analogies"
+            ]
+          },
+          {
+            "id": "reasoning-series",
+            "name": "Series & Patterns",
+            "canonical_id": "reasoning_series",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Number and Letter series"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Coding and Decoding",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Coding Logic"
+            ]
+          },
+          {
+            "id": "reasoning-direction-sense",
+            "name": "Direction Sense",
+            "canonical_id": "reasoning_direction_sense",
+            "estimated_hours": 3,
+            "subtopics": [
+              "Spatial Orientation"
+            ]
+          },
+          {
+            "id": "reasoning-blood-relations",
+            "name": "Blood Relations",
+            "canonical_id": "reasoning_blood_relations",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Family trees"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Syllogistic Reasoning",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Statements and Inferences"
+            ]
+          },
+          {
+            "id": "reasoning-non-verbal",
+            "name": "Non-Verbal Reasoning",
+            "canonical_id": "reasoning_non_verbal",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Spatial visualization"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "name": "English Language & Comprehension",
+        "weightage": "50 Qs Paper-1 / 200 Qs Paper-2",
+        "topics": [
+          {
+            "id": "english-grammar",
+            "name": "Grammar & Error Detection",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Tenses",
+              "Prepositions",
+              "Direct/Indirect"
+            ]
+          },
+          {
+            "id": "english-vocabulary",
+            "name": "Vocabulary, Idioms & Phrases",
+            "canonical_id": "english_vocabulary",
+            "estimated_hours": 12,
+            "subtopics": [
+              "One-word substitution",
+              "Synonyms/Antonyms"
+            ]
+          },
+          {
+            "id": "english-reading-comp",
+            "name": "Reading Comprehension Passages",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Extensive passages"
+            ]
+          },
+          {
+            "id": "english-cloze-test",
+            "name": "Cloze Tests",
+            "canonical_id": "english_cloze_test",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Vocabulary and grammar in context"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ga",
+        "name": "General Knowledge and General Awareness",
+        "weightage": "50 Questions Paper-1",
+        "topics": [
+          {
+            "id": "ga-indian-history",
+            "name": "Indian History",
+            "canonical_id": "ga_indian_history",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Ancient, Medieval, Modern"
+            ]
+          },
+          {
+            "id": "ga-indian-polity",
+            "name": "Indian Polity & Constitution",
+            "canonical_id": "ga_indian_polity",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Governance and Rights"
+            ]
+          },
+          {
+            "id": "ga-geography",
+            "name": "Geography",
+            "canonical_id": "ga_geography",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Indian and World geography"
+            ]
+          },
+          {
+            "id": "ga-general-science",
+            "name": "General Science",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Basic science principles"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Events & Static GK",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 8,
+            "subtopics": [
+              "National & International Affairs"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 20,
+      "max_age": 25,
+      "special_conditions": "Bachelor's Degree from a recognized university. Physical Standard & Endurance Test (PST/PET) required."
+    },
+    "age_requirements": "20 to 25 years",
+    "application_information": "Online at ssc.gov.in. Includes Computer Based Exam followed by Physical Endurance Test.",
+    "application_deadline": "2026-07-28",
+    "exam_date": "2026-10-10",
+    "official_source": "https://ssc.gov.in",
+    "syllabus_source": "SSC CPO Official Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "rrb-ntpc",
+    "name": "RRB Non-Technical Popular Categories",
+    "short_name": "RRB NTPC",
+    "conducting_organization": "Railway Recruitment Boards (RRB)",
+    "category": "Railways",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Mathematics",
+        "weightage": "30 Qs CBT-1 / 35 Qs CBT-2",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Number System, Decimals & Fractions",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 8,
+            "subtopics": [
+              "LCM, HCF",
+              "Divisibility rules"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentages",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Percentage concepts"
+            ]
+          },
+          {
+            "id": "quant-profit-loss",
+            "name": "Profit and Loss",
+            "canonical_id": "quant_profit_loss",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Discount",
+              "Selling price"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio and Proportion",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Ratios",
+              "Proportions"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time and Work",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Pipes & Cisterns",
+              "Work efficiency"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Time and Distance",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Trains",
+              "Speed calculations"
+            ]
+          },
+          {
+            "id": "quant-interest",
+            "name": "Simple and Compound Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Interest formulas"
+            ]
+          },
+          {
+            "id": "quant-algebra",
+            "name": "Elementary Algebra",
+            "canonical_id": "quant_algebra",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Polynomials",
+              "Equations"
+            ]
+          },
+          {
+            "id": "quant-geometry",
+            "name": "Geometry & Trigonometry",
+            "canonical_id": "quant_geometry",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Basic geometry",
+              "Standard trig values"
+            ]
+          },
+          {
+            "id": "quant-mensuration",
+            "name": "Elementary Statistics & Mensuration",
+            "canonical_id": "quant_mensuration",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Mean, Median, Mode",
+              "Areas & Volumes"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "General Intelligence and Reasoning",
+        "weightage": "30 Qs CBT-1 / 35 Qs CBT-2",
+        "topics": [
+          {
+            "id": "reasoning-analogy",
+            "name": "Analogies",
+            "canonical_id": "reasoning_analogy",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Direct and inverse analogies"
+            ]
+          },
+          {
+            "id": "reasoning-series",
+            "name": "Number & Alphabetical Series",
+            "canonical_id": "reasoning_series",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Series patterns"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Coding and Decoding",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Substitutions",
+              "Logical coding"
+            ]
+          },
+          {
+            "id": "reasoning-blood-relations",
+            "name": "Blood Relations & Jumbling",
+            "canonical_id": "reasoning_blood_relations",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Puzzles",
+              "Family relations"
+            ]
+          },
+          {
+            "id": "reasoning-direction-sense",
+            "name": "Direction Sense",
+            "canonical_id": "reasoning_direction_sense",
+            "estimated_hours": 3,
+            "subtopics": [
+              "Directions"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Syllogism & Venn Diagram",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Venn Diagrams",
+              "Conclusions"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "Statement-Conclusion & Decision Making",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Course of action",
+              "Logical decisions"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ga",
+        "name": "General Awareness & General Science",
+        "weightage": "40 Qs CBT-1 / 50 Qs CBT-2",
+        "topics": [
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Events of National and International Importance",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Sports",
+              "Awards",
+              "Schemes"
+            ]
+          },
+          {
+            "id": "ga-general-science",
+            "name": "General Science and Life Science (up to 10th CBSE)",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Physics",
+              "Chemistry",
+              "Biology basics"
+            ]
+          },
+          {
+            "id": "ga-indian-history",
+            "name": "History of India and Freedom Struggle",
+            "canonical_id": "ga_indian_history",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Freedom movement",
+              "Ancient/Medieval"
+            ]
+          },
+          {
+            "id": "ga-geography",
+            "name": "Physical, Social and Economic Geography of India & World",
+            "canonical_id": "ga_geography",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Rivers",
+              "Climates",
+              "Transport"
+            ]
+          },
+          {
+            "id": "ga-indian-polity",
+            "name": "Indian Polity and Governance - Constitution & Political System",
+            "canonical_id": "ga_indian_polity",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Constitution",
+              "Panchayati Raj"
+            ]
+          },
+          {
+            "id": "ga-railway-awareness",
+            "name": "Indian Railways History & Static GK",
+            "canonical_id": "ga_railway_gk",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Railway zones",
+              "Locomotives",
+              "Milestones"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 18,
+      "max_age": 36,
+      "special_conditions": "Graduate level posts require University Degree. (12th-level NTPC posts also exist for 18-33 yrs)."
+    },
+    "age_requirements": "18 to 36 years (Graduate posts with recent age relaxations)",
+    "application_information": "Online through regional RRB portals (e.g. rrbapply.gov.in). 2-stage Computer Based Test.",
+    "application_deadline": "2026-10-13",
+    "exam_date": "2026-12-20",
+    "official_source": "https://rrbapply.gov.in",
+    "syllabus_source": "RRB Centralized Employment Notice (CEN)",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "rrb-group-d",
+    "name": "RRB Group D (Level 1 Track Maintainer, Pointsman)",
+    "short_name": "RRB Group D",
+    "conducting_organization": "Railway Recruitment Cells (RRC) / RRB",
+    "category": "Railways",
+    "education_level": "10th",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Mathematics",
+        "weightage": "25 Questions",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Number System, Decimals & Fractions",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 6,
+            "subtopics": [
+              "LCM, HCF",
+              "Divisibility"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentages & Profit-Loss",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Basic %",
+              "Profit and loss"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio, Proportion & Ages",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Ratios"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time and Work, Pipes",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Efficiency"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Time, Speed and Distance",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Trains",
+              "Distances"
+            ]
+          },
+          {
+            "id": "quant-interest",
+            "name": "Simple & Compound Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 5,
+            "subtopics": [
+              "SI and CI"
+            ]
+          },
+          {
+            "id": "quant-algebra",
+            "name": "Elementary Algebra & Mensuration",
+            "canonical_id": "quant_algebra",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Basic area, volume, linear equations"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "General Intelligence and Reasoning",
+        "weightage": "30 Questions",
+        "topics": [
+          {
+            "id": "reasoning-analogy",
+            "name": "Analogies & Classification",
+            "canonical_id": "reasoning_analogy",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Similarities"
+            ]
+          },
+          {
+            "id": "reasoning-series",
+            "name": "Alphabetical & Number Series",
+            "canonical_id": "reasoning_series",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Series patterns"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Coding and Decoding",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Code letters"
+            ]
+          },
+          {
+            "id": "reasoning-blood-relations",
+            "name": "Relationships & Directions",
+            "canonical_id": "reasoning_blood_relations",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Blood relations",
+              "Directions"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Venn Diagrams & Syllogism",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Venn charts",
+              "Conclusions"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "science",
+        "name": "General Science",
+        "weightage": "25 Questions",
+        "topics": [
+          {
+            "id": "ga-general-science",
+            "name": "Physics, Chemistry and Life Sciences (10th Std NCERT)",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 16,
+            "subtopics": [
+              "Newton laws",
+              "Work & Energy",
+              "Periodic Table",
+              "Chemical Reactions",
+              "Human Organ Systems"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ga",
+        "name": "General Awareness and Current Affairs",
+        "weightage": "20 Questions",
+        "topics": [
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Affairs in Science, Tech, Sports, Culture",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 8,
+            "subtopics": [
+              "National affairs",
+              "Sports"
+            ]
+          },
+          {
+            "id": "ga-indian-polity",
+            "name": "Indian Polity, Economics & Geography",
+            "canonical_id": "ga_indian_polity",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Constitution basics",
+              "Geography"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "10th",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 18,
+      "max_age": 36,
+      "special_conditions": "10th pass (OR ITI from institutions recognized by NCVT/SCVT or equivalent)."
+    },
+    "age_requirements": "18 to 36 years",
+    "application_information": "Online via RRB portals. Single Stage CBT + Physical Efficiency Test (PET).",
+    "application_deadline": "2026-11-20",
+    "exam_date": "2027-01-15",
+    "official_source": "https://rrbapply.gov.in",
+    "syllabus_source": "RRB Group D Employment Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "ibps-po",
+    "name": "IBPS Probationary Officer (CRP PO/MT)",
+    "short_name": "IBPS PO",
+    "conducting_organization": "Institute of Banking Personnel Selection (IBPS)",
+    "category": "Banking",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Quantitative Aptitude & Data Analysis",
+        "weightage": "35 Qs Prelims / 35 Qs Mains",
+        "topics": [
+          {
+            "id": "quant-data-interpretation",
+            "name": "Advanced Data Interpretation (DI & Caselets)",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Radar DI",
+              "Missing DI",
+              "Caselet DI",
+              "Table & Bar DI"
+            ]
+          },
+          {
+            "id": "quant-number-system",
+            "name": "Number Series & Approximations",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Missing Number Series",
+              "Wrong Number Series",
+              "Simplification"
+            ]
+          },
+          {
+            "id": "quant-quadratic",
+            "name": "Quadratic Inequalities",
+            "canonical_id": "quant_algebra",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Root Comparison (x vs y)"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentages & Profit Loss",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 6,
+            "subtopics": [
+              "High-level Profit-loss"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio, Ages & Partnership",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Partnership capital"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time, Work and Pipes",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Wages & Efficiency"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Speed, Time and Boats",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Stream & Trains"
+            ]
+          },
+          {
+            "id": "quant-interest",
+            "name": "Simple & Compound Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Compounded multi-year"
+            ]
+          },
+          {
+            "id": "quant-probability",
+            "name": "Permutations, Combinations & Probability",
+            "canonical_id": "quant_probability",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Balls/Cards Probability",
+              "Arrangements"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "Reasoning Ability & Computer Aptitude",
+        "weightage": "35 Qs Prelims / 45 Qs Mains",
+        "topics": [
+          {
+            "id": "reasoning-puzzles",
+            "name": "Puzzles & Seating Arrangement",
+            "canonical_id": "reasoning_puzzles",
+            "estimated_hours": 16,
+            "subtopics": [
+              "Circular & Linear Seating",
+              "Floor & Flat Puzzles",
+              "Box Puzzles",
+              "Month-Day Matrix"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Syllogisms (Only a few cases)",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Reverse Syllogism",
+              "Only/A few"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Coded Inequalities & Chinese Coding",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Symbol Inequalities",
+              "Conditional Coding"
+            ]
+          },
+          {
+            "id": "reasoning-blood-relations",
+            "name": "Coded Blood Relations",
+            "canonical_id": "reasoning_blood_relations",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Coded generation trees"
+            ]
+          },
+          {
+            "id": "reasoning-direction-sense",
+            "name": "Coded Direction Sense",
+            "canonical_id": "reasoning_direction_sense",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Angular movements"
+            ]
+          },
+          {
+            "id": "reasoning-input-output",
+            "name": "Machine Input-Output",
+            "canonical_id": "reasoning_machine_io",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Step-by-step shifting",
+              "Number logic"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "Critical Reasoning",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Strong/Weak arguments",
+              "Cause and Effect",
+              "Course of Action"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "name": "English Language",
+        "weightage": "30 Qs Prelims / 35 Qs Mains",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Banking & Economy Reading Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Financial Articles",
+              "Inference & Vocab in context"
+            ]
+          },
+          {
+            "id": "english-cloze-test",
+            "name": "Cloze Test & Paragraph Fillers",
+            "canonical_id": "english_cloze_test",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Grammar context"
+            ]
+          },
+          {
+            "id": "english-parajumbles",
+            "name": "Sentence Rearrangement / Parajumbles",
+            "canonical_id": "english_parajumbles",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Story/Economy order"
+            ]
+          },
+          {
+            "id": "english-grammar",
+            "name": "Error Detection & Phrase Replacement",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Connector Rules",
+              "Modifiers"
+            ]
+          },
+          {
+            "id": "english-vocabulary",
+            "name": "Word Usage, Column Matching",
+            "canonical_id": "english_vocabulary",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Match the columns",
+              "Word swap"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "banking_awareness",
+        "name": "General, Economy & Banking Awareness",
+        "weightage": "40 Questions Mains",
+        "topics": [
+          {
+            "id": "ga-banking-awareness",
+            "name": "Banking & Financial Awareness",
+            "canonical_id": "ga_banking_awareness",
+            "estimated_hours": 14,
+            "subtopics": [
+              "RBI Structure & Monetary Policy",
+              "NPA, Basel Norms, PCA",
+              "Negotiable Instruments",
+              "Payment Systems (UPI, NEFT, RTGS)"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Financial & National Current Affairs",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Banking Appointments",
+              "MoUs, GDP Forecasts",
+              "Union Budget"
+            ]
+          },
+          {
+            "id": "ga-static-gk",
+            "name": "Static Banking & General GK",
+            "canonical_id": "ga_static_gk",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Headquarters, Taglines",
+              "Currency, Capital, Dams"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 20,
+      "max_age": 30,
+      "special_conditions": "Graduation Degree in any discipline from a recognized University."
+    },
+    "age_requirements": "20 to 30 years",
+    "application_information": "Online application at ibps.in. Prelims + Mains + Interview.",
+    "application_deadline": "2026-08-28",
+    "exam_date": "2026-10-19",
+    "official_source": "https://ibps.in",
+    "syllabus_source": "IBPS CRP PO/MT Official Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "ibps-clerk",
+    "name": "IBPS Clerk (CRP Clerical)",
+    "short_name": "IBPS Clerk",
+    "conducting_organization": "Institute of Banking Personnel Selection (IBPS)",
+    "category": "Banking",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Numerical Ability",
+        "weightage": "35 Qs Prelims / 50 Qs Mains",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Simplification & Approximation",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 6,
+            "subtopics": [
+              "BODMAS",
+              "Squares/Cubes",
+              "Fractions"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Data Interpretation",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Tables",
+              "Pie chart",
+              "Bar graph"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentages",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Basics"
+            ]
+          },
+          {
+            "id": "quant-profit-loss",
+            "name": "Profit and Loss",
+            "canonical_id": "quant_profit_loss",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Discounts"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio, Proportion & Ages",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Ages",
+              "Partnership"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time and Work",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Work speed"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Speed & Distance",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Trains",
+              "Streams"
+            ]
+          },
+          {
+            "id": "quant-interest",
+            "name": "Simple & Compound Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Interest formulas"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "Reasoning Ability & Computer Aptitude",
+        "weightage": "35 Qs Prelims / 50 Qs Mains",
+        "topics": [
+          {
+            "id": "reasoning-puzzles",
+            "name": "Puzzles & Seating",
+            "canonical_id": "reasoning_puzzles",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Linear row",
+              "Square table",
+              "Day puzzle"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Syllogisms",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Venn methods"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Coding-Decoding & Inequalities",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Direct inequalities",
+              "Letter substitution"
+            ]
+          },
+          {
+            "id": "reasoning-blood-relations",
+            "name": "Blood Relations",
+            "canonical_id": "reasoning_blood_relations",
+            "estimated_hours": 3,
+            "subtopics": [
+              "Family diagrams"
+            ]
+          },
+          {
+            "id": "reasoning-direction-sense",
+            "name": "Direction Sense",
+            "canonical_id": "reasoning_direction_sense",
+            "estimated_hours": 3,
+            "subtopics": [
+              "Distance and turn"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "name": "English Language",
+        "weightage": "30 Qs Prelims / 40 Qs Mains",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Reading Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 7,
+            "subtopics": [
+              "Story & Fact based passages"
+            ]
+          },
+          {
+            "id": "english-cloze-test",
+            "name": "Cloze Test",
+            "canonical_id": "english_cloze_test",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Vocabulary filling"
+            ]
+          },
+          {
+            "id": "english-grammar",
+            "name": "Error Detection & Sentence Correction",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Grammar checks"
+            ]
+          },
+          {
+            "id": "english-parajumbles",
+            "name": "Sentence Rearrangement",
+            "canonical_id": "english_parajumbles",
+            "estimated_hours": 4,
+            "subtopics": [
+              "5-sentence sequence"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "banking_awareness",
+        "name": "General and Financial Awareness",
+        "weightage": "50 Questions Mains",
+        "topics": [
+          {
+            "id": "ga-banking-awareness",
+            "name": "Banking Awareness",
+            "canonical_id": "ga_banking_awareness",
+            "estimated_hours": 10,
+            "subtopics": [
+              "RBI, Bank functions, Terms"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Affairs (Last 6 Months)",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 10,
+            "subtopics": [
+              "National and international news"
+            ]
+          },
+          {
+            "id": "ga-static-gk",
+            "name": "Static General Knowledge",
+            "canonical_id": "ga_static_gk",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Capitals, Airports, Parks"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 20,
+      "max_age": 28,
+      "special_conditions": "Degree (Graduation) in any discipline. Operating and working knowledge in computer systems is mandatory."
+    },
+    "age_requirements": "20 to 28 years",
+    "application_information": "Online at ibps.in. Prelims + Mains (No Interview for clerical cadre).",
+    "application_deadline": "2026-07-21",
+    "exam_date": "2026-08-30",
+    "official_source": "https://ibps.in",
+    "syllabus_source": "IBPS Clerk Official Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "sbi-po",
+    "name": "State Bank of India Probationary Officer",
+    "short_name": "SBI PO",
+    "conducting_organization": "State Bank of India (SBI)",
+    "category": "Banking",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Quantitative Aptitude & Data Analysis",
+        "weightage": "35 Qs Prelims / 30 Qs Mains",
+        "topics": [
+          {
+            "id": "quant-data-interpretation",
+            "name": "Data Analysis & Interpretation (Advanced)",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 15,
+            "subtopics": [
+              "Funnel/Scatter Charts",
+              "Probability DI",
+              "Caselet Analysis"
+            ]
+          },
+          {
+            "id": "quant-number-system",
+            "name": "Number Series & Data Sufficiency",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Two-statement Sufficiency",
+              "Pattern Series"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentages & Profit Loss",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Advanced application"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio, Proportion & Mixtures",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Alligations & Mixtures"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time and Work",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Variable efficiency"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Speed and Distance",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Relative motion"
+            ]
+          },
+          {
+            "id": "quant-interest",
+            "name": "Simple and Compound Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Complex iterations"
+            ]
+          },
+          {
+            "id": "quant-probability",
+            "name": "Probability & Combinatorics",
+            "canonical_id": "quant_probability",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Conditional probability"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "Reasoning & Computer Aptitude",
+        "weightage": "35 Qs Prelims / 40 Qs Mains",
+        "topics": [
+          {
+            "id": "reasoning-puzzles",
+            "name": "High-Level Puzzles & Seating",
+            "canonical_id": "reasoning_puzzles",
+            "estimated_hours": 18,
+            "subtopics": [
+              "Multi-variable seating",
+              "Uncertain number of persons",
+              "Hexagonal / Concentric tables"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "Critical Reasoning & Analytical Logic",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Weakening/Strengthening",
+              "Course of Action",
+              "Inferences"
+            ]
+          },
+          {
+            "id": "reasoning-input-output",
+            "name": "Input-Output Patterns",
+            "canonical_id": "reasoning_machine_io",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Double shifting"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Coded Reasoning",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Coded Direction and Inequalities"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Syllogism (Complex)",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Does not follow cases"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "name": "English Language",
+        "weightage": "30 Qs Prelims / 35 Qs Mains",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Complex Reading Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Global Economy Passages",
+              "Tone and Theme"
+            ]
+          },
+          {
+            "id": "english-cloze-test",
+            "name": "Cloze Test & Connectors",
+            "canonical_id": "english_cloze_test",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Sentence Starters",
+              "Connectors"
+            ]
+          },
+          {
+            "id": "english-parajumbles",
+            "name": "Parajumbles",
+            "canonical_id": "english_parajumbles",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Odd sentence out"
+            ]
+          },
+          {
+            "id": "english-grammar",
+            "name": "Error Detection",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Contextual errors"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "banking_awareness",
+        "name": "General / Economy / Banking Awareness",
+        "weightage": "50 Questions Mains",
+        "topics": [
+          {
+            "id": "ga-banking-awareness",
+            "name": "Banking & Financial Ecosystem",
+            "canonical_id": "ga_banking_awareness",
+            "estimated_hours": 14,
+            "subtopics": [
+              "SBI History & Products",
+              "Fintech innovations",
+              "RBI Guidelines",
+              "Monetary Policy"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Economy & National Current Affairs",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Global summits",
+              "National economic indicators",
+              "Budget"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 21,
+      "max_age": 30,
+      "special_conditions": "Graduation in any discipline from a recognized University. Final year students can apply conditionally."
+    },
+    "age_requirements": "21 to 30 years",
+    "application_information": "Online via sbi.co.in/careers. Prelims + Mains (Objective + Descriptive) + GE & Interview.",
+    "application_deadline": "2026-10-05",
+    "exam_date": "2026-11-28",
+    "official_source": "https://sbi.co.in/web/careers",
+    "syllabus_source": "SBI PO Official Advertisement",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "sbi-clerk",
+    "name": "State Bank of India Junior Associates (Clerical)",
+    "short_name": "SBI Clerk",
+    "conducting_organization": "State Bank of India (SBI)",
+    "category": "Banking",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "quant",
+        "name": "Numerical Ability",
+        "weightage": "35 Qs Prelims / 50 Qs Mains",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Simplification & Approximation",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Fast calculations",
+              "Surds"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Data Interpretation",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Bar, Line, Tables"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Percentages & Profit-Loss",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Percentages",
+              "Discounts"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio, Proportion, Ages",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Partnership"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time and Work",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Pipes"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Time, Speed, Distance",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Trains",
+              "Boats"
+            ]
+          },
+          {
+            "id": "quant-interest",
+            "name": "Simple & Compound Interest",
+            "canonical_id": "quant_interest",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Interest"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reasoning",
+        "name": "Reasoning Ability & Computer Aptitude",
+        "weightage": "35 Qs Prelims / 50 Qs Mains",
+        "topics": [
+          {
+            "id": "reasoning-puzzles",
+            "name": "Puzzles and Seating Arrangement",
+            "canonical_id": "reasoning_puzzles",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Floor puzzles",
+              "Circle/Line arrangements"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Syllogism",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Standard rules"
+            ]
+          },
+          {
+            "id": "reasoning-coding-decoding",
+            "name": "Inequalities & Coding",
+            "canonical_id": "reasoning_coding_decoding",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Symbol coding"
+            ]
+          },
+          {
+            "id": "reasoning-blood-relations",
+            "name": "Blood Relations & Directions",
+            "canonical_id": "reasoning_blood_relations",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Family trees",
+              "Cardinal directions"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "name": "English Language",
+        "weightage": "30 Qs Prelims / 40 Qs Mains",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Reading Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Passage questions"
+            ]
+          },
+          {
+            "id": "english-grammar",
+            "name": "Error Detection & Grammar",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Tenses",
+              "Prepositions"
+            ]
+          },
+          {
+            "id": "english-cloze-test",
+            "name": "Cloze Test",
+            "canonical_id": "english_cloze_test",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Word blanks"
+            ]
+          },
+          {
+            "id": "english-parajumbles",
+            "name": "Sentence Rearrangement",
+            "canonical_id": "english_parajumbles",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Rearrange text"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "banking_awareness",
+        "name": "General / Financial Awareness",
+        "weightage": "50 Questions Mains",
+        "topics": [
+          {
+            "id": "ga-banking-awareness",
+            "name": "Financial & Banking Awareness",
+            "canonical_id": "ga_banking_awareness",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Banking fundamentals",
+              "RBI"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Affairs",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 10,
+            "subtopics": [
+              "6 months events"
+            ]
+          },
+          {
+            "id": "ga-static-gk",
+            "name": "Static GK",
+            "canonical_id": "ga_static_gk",
+            "estimated_hours": 4,
+            "subtopics": [
+              "Static facts"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 20,
+      "max_age": 28,
+      "special_conditions": "Graduation in any discipline from a recognized University. Proficiency in official local language required."
+    },
+    "age_requirements": "20 to 28 years",
+    "application_information": "Online via sbi.co.in/careers. Prelims + Mains + Local Language Test.",
+    "application_deadline": "2026-12-10",
+    "exam_date": "2027-01-20",
+    "official_source": "https://sbi.co.in/web/careers",
+    "syllabus_source": "SBI Junior Associates Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "rbi-grade-b",
+    "name": "Reserve Bank of India Grade B Officers (General)",
+    "short_name": "RBI Grade B",
+    "conducting_organization": "Reserve Bank of India (RBI)",
+    "category": "Financial Regulatory",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "phase1_ga",
+        "name": "General Awareness (Phase 1)",
+        "weightage": "80 Questions Phase-1",
+        "topics": [
+          {
+            "id": "ga-banking-awareness",
+            "name": "Banking & Macroeconomic Affairs",
+            "canonical_id": "ga_banking_awareness",
+            "estimated_hours": 16,
+            "subtopics": [
+              "RBI circulars",
+              "Monetary policy",
+              "Union Budget",
+              "Economic Survey"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "National & International Events",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Reports & Indices",
+              "Schemes",
+              "Global financial news"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "phase1_reasoning",
+        "name": "Reasoning Ability (Phase 1)",
+        "weightage": "60 Questions Phase-1",
+        "topics": [
+          {
+            "id": "reasoning-puzzles",
+            "name": "Complex Puzzles & Seating",
+            "canonical_id": "reasoning_puzzles",
+            "estimated_hours": 16,
+            "subtopics": [
+              "Multi-tier puzzles",
+              "Variable based grids"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "Critical Reasoning",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Assumptions, Arguments, Inferences"
+            ]
+          },
+          {
+            "id": "reasoning-syllogism",
+            "name": "Syllogism & Input-Output",
+            "canonical_id": "reasoning_syllogism",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Complex Syllogism",
+              "Machine IO"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "phase1_quant",
+        "name": "Quantitative Aptitude (Phase 1)",
+        "weightage": "30 Questions Phase-1",
+        "topics": [
+          {
+            "id": "quant-data-interpretation",
+            "name": "Data Interpretation & Arithmetic",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Arithmetic DI",
+              "Caselets"
+            ]
+          },
+          {
+            "id": "quant-number-system",
+            "name": "Number Series & Quadratic",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 5,
+            "subtopics": [
+              "Pattern analysis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "phase1_english",
+        "name": "English Language (Phase 1)",
+        "weightage": "30 Questions Phase-1",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Reading Comprehension & Grammar",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Economic passages",
+              "Advanced vocab"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "phase2_esi",
+        "name": "Economic & Social Issues (ESI - Phase 2)",
+        "weightage": "100 Marks (Objective + Descriptive)",
+        "topics": [
+          {
+            "id": "esi-growth-development",
+            "name": "Growth, Development & Poverty",
+            "canonical_id": "esi_growth",
+            "estimated_hours": 16,
+            "subtopics": [
+              "National Income",
+              "Human Development",
+              "Sustainable Development Goals"
+            ]
+          },
+          {
+            "id": "esi-indian-economy",
+            "name": "Indian Economy Structure & Reforms",
+            "canonical_id": "esi_structure",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Agriculture, Industry, Services",
+              "Inflation & Balance of Payments"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "phase2_finance_mgmt",
+        "name": "Finance & Management (Phase 2)",
+        "weightage": "100 Marks (Objective + Descriptive)",
+        "topics": [
+          {
+            "id": "finance-system",
+            "name": "Financial System & Markets",
+            "canonical_id": "finance_markets",
+            "estimated_hours": 16,
+            "subtopics": [
+              "Money & Bond Markets",
+              "Derivatives",
+              "Corporate Governance"
+            ]
+          },
+          {
+            "id": "management-principles",
+            "name": "Management & Organizational Behavior",
+            "canonical_id": "management_principles",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Leadership Theories",
+              "Motivation",
+              "Communication",
+              "HRD"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 60,
+      "min_age": 21,
+      "max_age": 30,
+      "special_conditions": "Minimum 60% marks (50% for SC/ST/PwBD) in Bachelor's Degree OR in 10th and 12th standard examinations."
+    },
+    "age_requirements": "21 to 30 years (34 for M.Phil/Ph.D candidates)",
+    "application_information": "Online via rbi.org.in. Phase 1 Online Exam + Phase 2 (Descriptive+Obj) + Interview.",
+    "application_deadline": "2026-09-08",
+    "exam_date": "2026-10-25",
+    "official_source": "https://www.rbi.org.in",
+    "syllabus_source": "RBI Grade B Recruitment Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "nabard-grade-a",
+    "name": "NABARD Assistant Manager in Grade A (RDBS)",
+    "short_name": "NABARD Grade A",
+    "conducting_organization": "National Bank for Agriculture and Rural Development",
+    "category": "Financial Regulatory",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "phase1_reasoning",
+        "name": "Reasoning, Quant & English",
+        "weightage": "60 Questions Phase-1",
+        "topics": [
+          {
+            "id": "reasoning-puzzles",
+            "name": "Reasoning Ability & Puzzles",
+            "canonical_id": "reasoning_puzzles",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Seating, Syllogisms, Inequalities"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Quantitative Aptitude & DI",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 10,
+            "subtopics": [
+              "DI, Arithmetic, Simplification"
+            ]
+          },
+          {
+            "id": "english-reading-comp",
+            "name": "English Language",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Comprehension, Grammar, Cloze"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "phase1_ga",
+        "name": "General Awareness & Computer Knowledge",
+        "weightage": "40 Questions Phase-1",
+        "topics": [
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Affairs & Banking",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Agri news, Banking, National affairs"
+            ]
+          },
+          {
+            "id": "ga-computer",
+            "name": "Computer Knowledge",
+            "canonical_id": "ga_computer_aptitude",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Hardware, Software, Networking"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ard_esi",
+        "name": "Agriculture & Rural Development (ARD) + ESI",
+        "weightage": "80 Qs Phase-1 / 100 Marks Phase-2",
+        "topics": [
+          {
+            "id": "ard-agri-basics",
+            "name": "Agriculture & Agronomy",
+            "canonical_id": "ard_agronomy",
+            "estimated_hours": 18,
+            "subtopics": [
+              "Cropping systems, Soil science, Irrigation, Horticulture, Animal Husbandry"
+            ]
+          },
+          {
+            "id": "ard-rural-dev",
+            "name": "Rural Development & Govt Schemes",
+            "canonical_id": "ard_rural_development",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Panchayati Raj, Rural credit, SHGs, Govt Agriculture Schemes"
+            ]
+          },
+          {
+            "id": "esi-growth-development",
+            "name": "Economic & Social Issues",
+            "canonical_id": "esi_growth",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Rural economy, Inflation, Social structure"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 60,
+      "min_age": 21,
+      "max_age": 30,
+      "special_conditions": "Bachelor’s Degree in any subject with a minimum of 60% marks (55% for SC/ST/PWBD) or Post Graduate degree with 55% marks."
+    },
+    "age_requirements": "21 to 30 years",
+    "application_information": "Online at nabard.org. Phase I (Prelims) + Phase II (Mains) + Interview.",
+    "application_deadline": "2026-08-15",
+    "exam_date": "2026-10-04",
+    "official_source": "https://www.nabard.org",
+    "syllabus_source": "NABARD Grade A Official Brochure",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "sebi-grade-a",
+    "name": "SEBI Assistant Manager (Grade A - General Stream)",
+    "short_name": "SEBI Grade A",
+    "conducting_organization": "Securities and Exchange Board of India (SEBI)",
+    "category": "Financial Regulatory",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "phase1_paper1",
+        "name": "General Awareness, English, Quant & Reasoning",
+        "weightage": "100 Marks (Phase 1 Paper 1)",
+        "topics": [
+          {
+            "id": "ga-current-affairs",
+            "name": "General Awareness (Financial Sector Focus)",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 10,
+            "subtopics": [
+              "SEBI news, Capital markets, Union Budget"
+            ]
+          },
+          {
+            "id": "english-reading-comp",
+            "name": "English Language",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Comprehension, Grammar, Vocabulary"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Quantitative Aptitude",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 10,
+            "subtopics": [
+              "DI, Arithmetic, Series"
+            ]
+          },
+          {
+            "id": "reasoning-puzzles",
+            "name": "Reasoning Ability",
+            "canonical_id": "reasoning_puzzles",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Puzzles, Seating, Syllogisms"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "specialized_paper2",
+        "name": "Commerce, Accountancy, Management, Finance, Costing, Companies Act & Economics",
+        "weightage": "100 Marks (Phase 1 Paper 2 & Phase 2 Paper 2)",
+        "topics": [
+          {
+            "id": "sebi-commerce-accounts",
+            "name": "Commerce & Accountancy",
+            "canonical_id": "sebi_accounting",
+            "estimated_hours": 15,
+            "subtopics": [
+              "Accounting Standards, Financial Statements, Ratio Analysis"
+            ]
+          },
+          {
+            "id": "management-principles",
+            "name": "Management Concepts",
+            "canonical_id": "management_principles",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Leadership, HR, Motivation, Corporate Governance"
+            ]
+          },
+          {
+            "id": "finance-system",
+            "name": "Financial System & Securities Market",
+            "canonical_id": "finance_markets",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Primary & Secondary Market, SEBI Regulations, Mutual Funds"
+            ]
+          },
+          {
+            "id": "sebi-costing",
+            "name": "Costing",
+            "canonical_id": "sebi_costing",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Marginal Costing, Standard Costing, Budgets"
+            ]
+          },
+          {
+            "id": "sebi-companies-act",
+            "name": "Companies Act, 2013",
+            "canonical_id": "sebi_companies_act",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Incorporation, Board meetings, Audit"
+            ]
+          },
+          {
+            "id": "ga-economics",
+            "name": "Economics & Macro Analysis",
+            "canonical_id": "ga_economics",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Demand-Supply, Fiscal Policy, Inflation"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 21,
+      "max_age": 30,
+      "special_conditions": "Master's Degree in any discipline OR Bachelor's Degree in Law OR Engineering OR CA/CFA/CS/ICWA."
+    },
+    "age_requirements": "21 to 30 years",
+    "application_information": "Online via sebi.gov.in. Phase 1 -> Phase 2 -> Interview.",
+    "application_deadline": "2026-07-15",
+    "exam_date": "2026-08-25",
+    "official_source": "https://www.sebi.gov.in",
+    "syllabus_source": "SEBI Grade A Official Advertisement",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "upsc-cse",
+    "name": "UPSC Civil Services Examination (IAS, IPS, IFS, IRS)",
+    "short_name": "UPSC CSE",
+    "conducting_organization": "Union Public Service Commission (UPSC)",
+    "category": "Civil Services",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "prelims_gs1",
+        "name": "General Studies - Paper I (Prelims)",
+        "weightage": "100 Questions (200 Marks)",
+        "topics": [
+          {
+            "id": "ga-indian-polity",
+            "name": "Indian Polity & Governance",
+            "canonical_id": "ga_indian_polity",
+            "estimated_hours": 24,
+            "subtopics": [
+              "Constitution, Political System, Panchayati Raj, Rights Issues, Public Policy"
+            ]
+          },
+          {
+            "id": "ga-history",
+            "name": "History of India & Indian National Movement",
+            "canonical_id": "ga_indian_history",
+            "estimated_hours": 26,
+            "subtopics": [
+              "Ancient, Medieval, Modern Freedom Struggle, Art and Culture"
+            ]
+          },
+          {
+            "id": "ga-geography",
+            "name": "Indian & World Geography",
+            "canonical_id": "ga_geography",
+            "estimated_hours": 22,
+            "subtopics": [
+              "Physical, Social, Economic Geography of India and World"
+            ]
+          },
+          {
+            "id": "ga-economics",
+            "name": "Economic & Social Development",
+            "canonical_id": "ga_economics",
+            "estimated_hours": 20,
+            "subtopics": [
+              "Sustainable Development, Poverty, Inclusion, Demographics, Social Sector"
+            ]
+          },
+          {
+            "id": "upsc-env",
+            "name": "Environment, Ecology & Biodiversity",
+            "canonical_id": "upsc_environment",
+            "estimated_hours": 18,
+            "subtopics": [
+              "Climate Change, Conservation, Protected Areas, Environmental Conventions"
+            ]
+          },
+          {
+            "id": "ga-science",
+            "name": "General Science & Technology",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Space, Biotech, Defense Tech, AI & Robotics, Health"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Events of National & International Importance",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 20,
+            "subtopics": [
+              "Government Policies, Bilateral Relations, Treaties"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prelims_csat",
+        "name": "CSAT - Paper II (Prelims - Qualifying 33%)",
+        "weightage": "80 Questions (200 Marks)",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Reading Comprehension & Interpersonal Skills",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Inference passages, Critical conclusions"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "Logical Reasoning & Analytical Ability",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Deductive logic, Syllogisms, Problem Solving"
+            ]
+          },
+          {
+            "id": "quant-number-system",
+            "name": "Basic Numeracy (10th standard)",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Numbers, Divisibility, Orders of magnitude"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Data Interpretation (Charts, Graphs)",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Data sufficiency, Tables"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 21,
+      "max_age": 32,
+      "special_conditions": "Bachelor's Degree in any discipline from a recognized university. 6 attempts for General category."
+    },
+    "age_requirements": "21 to 32 years (Relaxation up to 35 for OBC, 37 for SC/ST)",
+    "application_information": "Online via upsc.gov.in / upsconline.nic.in. Prelims + Mains (9 papers) + Personality Test.",
+    "application_deadline": "2026-03-05",
+    "exam_date": "2026-05-24",
+    "official_source": "https://upsc.gov.in",
+    "syllabus_source": "UPSC CSE Official Gazette Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "upsc-cds",
+    "name": "UPSC Combined Defence Services Examination",
+    "short_name": "UPSC CDS",
+    "conducting_organization": "Union Public Service Commission (UPSC)",
+    "category": "Defence",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "english",
+        "name": "English",
+        "weightage": "100 Marks",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Reading Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Inference and tone"
+            ]
+          },
+          {
+            "id": "english-grammar",
+            "name": "Grammar, Parts of Speech & Ordering",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Spotting errors, Sentence rearrangement, Cloze"
+            ]
+          },
+          {
+            "id": "english-vocabulary",
+            "name": "Synonyms, Antonyms, Idioms",
+            "canonical_id": "english_vocabulary",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Word usage in context"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gk",
+        "name": "General Knowledge",
+        "weightage": "100 Marks",
+        "topics": [
+          {
+            "id": "ga-indian-polity",
+            "name": "Indian Polity & Constitution",
+            "canonical_id": "ga_indian_polity",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Executive, Judiciary, Rights"
+            ]
+          },
+          {
+            "id": "ga-history",
+            "name": "Indian History & Culture",
+            "canonical_id": "ga_indian_history",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Ancient, Medieval, Modern"
+            ]
+          },
+          {
+            "id": "ga-geography",
+            "name": "Physical & Indian Geography",
+            "canonical_id": "ga_geography",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Atmosphere, Oceanography, Indian physical"
+            ]
+          },
+          {
+            "id": "ga-science",
+            "name": "General Science (Physics, Chem, Bio)",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Optics, Electricity, Chemistry, Human Biology"
+            ]
+          },
+          {
+            "id": "ga-defence",
+            "name": "Defence & Current Events",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Military exercises, International events"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quant",
+        "name": "Elementary Mathematics (IMA, INA, AFA)",
+        "weightage": "100 Marks",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Arithmetic & Number Theory",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Divisibility, HCF/LCM, Prime numbers"
+            ]
+          },
+          {
+            "id": "quant-algebra",
+            "name": "Algebra",
+            "canonical_id": "quant_algebra",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Simultaneous equations, Quadratic roots, Remainder theorem"
+            ]
+          },
+          {
+            "id": "quant-trigonometry",
+            "name": "Trigonometry",
+            "canonical_id": "quant_trigonometry",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Trig tables, Identities, Heights & Distances"
+            ]
+          },
+          {
+            "id": "quant-geometry",
+            "name": "Geometry & Mensuration",
+            "canonical_id": "quant_geometry",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Properties of triangles, Circles, Surface area and volume"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Statistics & Data",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Frequency polygons, Histograms, Mean/Median"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 19,
+      "max_age": 24,
+      "special_conditions": "Degree for IMA/OTA. Engineering Degree for INA. Degree with Physics & Math at 12th or Engineering for AFA. Unmarried candidates."
+    },
+    "age_requirements": "19 to 24 years (up to 25 for OTA)",
+    "application_information": "Conducted twice yearly (CDS-I and CDS-II) via upsc.gov.in. Written Exam + SSB Interview.",
+    "application_deadline": "2026-06-04",
+    "exam_date": "2026-09-01",
+    "official_source": "https://upsc.gov.in",
+    "syllabus_source": "UPSC CDS Official Examination Notice",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "upsc-capf",
+    "name": "UPSC Central Armed Police Forces (Assistant Commandants)",
+    "short_name": "UPSC CAPF (AC)",
+    "conducting_organization": "Union Public Service Commission (UPSC)",
+    "category": "Defence",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "paper1_gai",
+        "name": "General Ability & Intelligence (Paper 1)",
+        "weightage": "125 Questions (250 Marks)",
+        "topics": [
+          {
+            "id": "ga-indian-polity",
+            "name": "Indian Polity & Governance",
+            "canonical_id": "ga_indian_polity",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Constitution, Security Architecture, Rights"
+            ]
+          },
+          {
+            "id": "ga-history",
+            "name": "History of India & Freedom Movement",
+            "canonical_id": "ga_indian_history",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Modern History, Social movements"
+            ]
+          },
+          {
+            "id": "ga-geography",
+            "name": "Geography (India & World)",
+            "canonical_id": "ga_geography",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Physical & Economic Geography"
+            ]
+          },
+          {
+            "id": "ga-economics",
+            "name": "Indian Economy",
+            "canonical_id": "ga_economics",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Economic policies, Indicators"
+            ]
+          },
+          {
+            "id": "ga-science",
+            "name": "General Science",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Applied physics, Chemistry, Life science"
+            ]
+          },
+          {
+            "id": "ga-current-affairs",
+            "name": "Current Affairs & National Security",
+            "canonical_id": "ga_current_affairs",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Internal security, Border management, Defence deals"
+            ]
+          },
+          {
+            "id": "quant-number-system",
+            "name": "Quantitative Aptitude & Data",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Basic math, DI, Percentages"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "General Mental Ability & Reasoning",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Analogies, Series, Verbal reasoning"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "paper2_essay",
+        "name": "General Studies, Essay & Comprehension (Paper 2)",
+        "weightage": "200 Marks (Descriptive)",
+        "topics": [
+          {
+            "id": "capf-essay",
+            "name": "Essay Writing (Security, Polity, Economy)",
+            "canonical_id": "capf_essay",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Structuring arguments, Counter-views, Counter-terror"
+            ]
+          },
+          {
+            "id": "english-reading-comp",
+            "name": "Comprehension, Précis & Report Writing",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Précis rules, Report format, Counter-arguments"
+            ]
+          },
+          {
+            "id": "english-grammar",
+            "name": "English Grammar & Usage",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Voice, Narration, Sentence Correction"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 0,
+      "min_age": 20,
+      "max_age": 25,
+      "special_conditions": "Bachelor's Degree from a recognized university. Physical & Medical standards required for BSF, CRPF, CISF, ITBP, SSB."
+    },
+    "age_requirements": "20 to 25 years (relaxations for OBC/SC/ST)",
+    "application_information": "Online via upsc.gov.in. Written Exam -> Physical Efficiency Test (PET) -> Interview/Personality Test.",
+    "application_deadline": "2026-05-14",
+    "exam_date": "2026-08-04",
+    "official_source": "https://upsc.gov.in",
+    "syllabus_source": "UPSC CAPF Official Notification",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "ctet",
+    "name": "Central Teacher Eligibility Test (CTET Paper II - Elementary)",
+    "short_name": "CTET",
+    "conducting_organization": "Central Board of Secondary Education (CBSE)",
+    "category": "Teaching",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "cdp",
+        "name": "Child Development and Pedagogy",
+        "weightage": "30 Questions",
+        "topics": [
+          {
+            "id": "ctet-child-dev",
+            "name": "Child Development & Learning Principles",
+            "canonical_id": "pedagogy_child_dev",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Piaget, Kohlberg, Vygotsky",
+              "Constructivism, Inclusive education",
+              "Special needs learning"
+            ]
+          },
+          {
+            "id": "ctet-learning-pedagogy",
+            "name": "Learning and Pedagogy",
+            "canonical_id": "pedagogy_learning",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Motivation and learning",
+              "Assessment for learning",
+              "Problem solver & scientific investigator"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lang1",
+        "name": "Language I (English / Hindi)",
+        "weightage": "30 Questions",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Language Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Two unseen prose/poem passages",
+              "Grammar & Verbal ability"
+            ]
+          },
+          {
+            "id": "ctet-lang-pedagogy",
+            "name": "Pedagogy of Language Development",
+            "canonical_id": "pedagogy_language",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Learning and acquisition",
+              "Principles of language teaching",
+              "Remedial teaching"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lang2",
+        "name": "Language II",
+        "weightage": "30 Questions",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Language Comprehension II",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Unseen prose passages"
+            ]
+          },
+          {
+            "id": "ctet-lang-pedagogy",
+            "name": "Language Teaching & Challenges",
+            "canonical_id": "pedagogy_language",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Evaluating language proficiency"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "math_science",
+        "name": "Mathematics and Science",
+        "weightage": "60 Questions",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Number System & Algebra",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Knowing numbers, Fractions, Linear expressions"
+            ]
+          },
+          {
+            "id": "quant-geometry",
+            "name": "Geometry & Mensuration",
+            "canonical_id": "quant_geometry",
+            "estimated_hours": 8,
+            "subtopics": [
+              "2D & 3D figures, Data handling"
+            ]
+          },
+          {
+            "id": "ga-general-science",
+            "name": "Science Concepts (Food, Materials, Living World)",
+            "canonical_id": "ga_general_science",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Sources of food, Components, Electric current, Magnets, Living organisms"
+            ]
+          },
+          {
+            "id": "ctet-science-pedagogy",
+            "name": "Pedagogy of Mathematics & Science",
+            "canonical_id": "pedagogy_science_math",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Nature of mathematics, Curriculum, Evaluation, Remedial methods"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 50,
+      "min_age": 18,
+      "max_age": 99,
+      "special_conditions": "Graduation with at least 50% marks and passed or appearing in 1-year B.Ed / 2-year D.El.Ed / B.El.Ed."
+    },
+    "age_requirements": "18+ years (No upper age limit)",
+    "application_information": "Conducted biannually by CBSE on ctet.nic.in. Qualifying certificate validity is lifetime.",
+    "application_deadline": "2026-10-16",
+    "exam_date": "2026-12-14",
+    "official_source": "https://ctet.nic.in",
+    "syllabus_source": "CTET Information Bulletin",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "ugc-net",
+    "name": "UGC National Eligibility Test (Paper 1 - General Teaching & Research)",
+    "short_name": "UGC NET",
+    "conducting_organization": "National Testing Agency (NTA)",
+    "category": "Teaching",
+    "education_level": "Post Graduate",
+    "subjects": [
+      {
+        "id": "paper1_core",
+        "name": "General Paper on Teaching & Research Aptitude",
+        "weightage": "50 Questions (100 Marks)",
+        "topics": [
+          {
+            "id": "net-teaching-apt",
+            "name": "Teaching Aptitude",
+            "canonical_id": "pedagogy_teaching_aptitude",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Levels of teaching (Memory, Understanding, Reflective)",
+              "Learner characteristics",
+              "Evaluation systems"
+            ]
+          },
+          {
+            "id": "net-research-apt",
+            "name": "Research Aptitude",
+            "canonical_id": "net_research_aptitude",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Types of research, Methods, Thesis writing, Ethics in research, ICT in research"
+            ]
+          },
+          {
+            "id": "english-reading-comp",
+            "name": "Reading Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 6,
+            "subtopics": [
+              "A passage of text and questions"
+            ]
+          },
+          {
+            "id": "net-communication",
+            "name": "Communication",
+            "canonical_id": "net_communication",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Types of communication, Barriers, Mass-Media and Society"
+            ]
+          },
+          {
+            "id": "quant-number-system",
+            "name": "Mathematical Reasoning & Aptitude",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Number series, Letter series, Codes, Fractions, Time & Distance, Ratio, Proportion"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "Logical Reasoning & Indian Logic (Pramanas)",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Structure of arguments, Venn diagrams, Pramanas (Pratyaksha, Anumana, Upamana, Shabda)"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Data Interpretation",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Quantitative and Qualitative Data, Graphical Representation"
+            ]
+          },
+          {
+            "id": "ga-computer",
+            "name": "Information and Communication Technology (ICT)",
+            "canonical_id": "ga_computer_aptitude",
+            "estimated_hours": 6,
+            "subtopics": [
+              "General abbreviations, Internet, Email, Digital initiatives in higher education"
+            ]
+          },
+          {
+            "id": "upsc-env",
+            "name": "People, Development and Environment",
+            "canonical_id": "upsc_environment",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Millennium and Sustainable Development goals, Anthropogenic activities, Pollution, Climate change"
+            ]
+          },
+          {
+            "id": "net-higher-education",
+            "name": "Higher Education System",
+            "canonical_id": "net_higher_education",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Institutions of higher learning in ancient India, Evolution of research, Regulatory bodies"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Post Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 55,
+      "min_age": 21,
+      "max_age": 30,
+      "special_conditions": "Master's Degree or equivalent with at least 55% marks (50% for SC/ST/OBC). No upper age limit for Assistant Professor; max 30 yrs for JRF."
+    },
+    "age_requirements": "Max 30 years for JRF; No age limit for Assistant Professor",
+    "application_information": "Conducted by NTA twice a year (June & December cycles) on ugcnet.nta.nic.in.",
+    "application_deadline": "2026-05-10",
+    "exam_date": "2026-06-21",
+    "official_source": "https://ugcnet.nta.nic.in",
+    "syllabus_source": "UGC NET Official Syllabus Paper 1",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "gate",
+    "name": "Graduate Aptitude Test in Engineering (General Aptitude)",
+    "short_name": "GATE (General Aptitude)",
+    "conducting_organization": "IITs / IISc (Rotating)",
+    "category": "Engineering",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "general_aptitude",
+        "name": "General Aptitude (GA)",
+        "weightage": "15 Marks in all 30 papers",
+        "topics": [
+          {
+            "id": "english-grammar",
+            "name": "Verbal Aptitude (Grammar & Vocabulary)",
+            "canonical_id": "english_grammar",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Tenses, Articles, Word groups, Vocabulary"
+            ]
+          },
+          {
+            "id": "english-reading-comp",
+            "name": "Reading & Critical Reasoning",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Reading comprehension, Narrative sequencing, Logical deduction"
+            ]
+          },
+          {
+            "id": "quant-number-system",
+            "name": "Quantitative Aptitude & Numerical Computation",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Numerical computation, Estimation, Percentages, Powers, Exponents"
+            ]
+          },
+          {
+            "id": "quant-algebra",
+            "name": "Numerical Reasoning & Mensuration",
+            "canonical_id": "quant_algebra",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Logarithms, Series, Permutations & Combinations, Areas and Volumes"
+            ]
+          },
+          {
+            "id": "quant-data-interpretation",
+            "name": "Data Interpretation",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 6,
+            "subtopics": [
+              "Bar charts, Pie charts, 2D plots"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "Analytical & Spatial Aptitude",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Induction, Deduction, Spatial folding, Reflection, 2D/3D transformation"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "Engineering",
+        "Science",
+        "Technology",
+        "Architecture",
+        "Commerce",
+        "Arts"
+      ],
+      "min_percentage": 0,
+      "min_age": 20,
+      "max_age": 99,
+      "special_conditions": "Currently studying in 3rd or higher year of any undergraduate degree or completed degree in Engineering / Technology / Science / Arts / Commerce."
+    },
+    "age_requirements": "No age limit",
+    "application_information": "Conducted once a year in February. Online via gate2026.iit... portal.",
+    "application_deadline": "2026-09-29",
+    "exam_date": "2027-02-07",
+    "official_source": "https://gate.iisc.ac.in",
+    "syllabus_source": "GATE General Aptitude Official Syllabus",
+    "data_status": "VERIFIED"
+  },
+  {
+    "id": "cat",
+    "name": "Common Admission Test (IIMs & Top B-Schools)",
+    "short_name": "CAT",
+    "conducting_organization": "Indian Institutes of Management (IIMs)",
+    "category": "Management",
+    "education_level": "Graduate",
+    "subjects": [
+      {
+        "id": "varc",
+        "name": "Verbal Ability & Reading Comprehension (VARC)",
+        "weightage": "24 Questions (66 Marks)",
+        "topics": [
+          {
+            "id": "english-reading-comp",
+            "name": "Advanced Reading Comprehension",
+            "canonical_id": "english_reading_comprehension",
+            "estimated_hours": 20,
+            "subtopics": [
+              "Philosophy, Sociology, Economics, Science passages",
+              "Central idea, Tone, Inference"
+            ]
+          },
+          {
+            "id": "english-parajumbles",
+            "name": "Para-Summary & Para-Jumbles",
+            "canonical_id": "english_parajumbles",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Odd one out sentence",
+              "Para summary",
+              "Para completion"
+            ]
+          },
+          {
+            "id": "reasoning-critical",
+            "name": "Critical Reasoning in Text",
+            "canonical_id": "reasoning_critical",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Author's argument, Underlying assumptions"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dilr",
+        "name": "Data Interpretation & Logical Reasoning (DILR)",
+        "weightage": "20 Questions (60 Marks)",
+        "topics": [
+          {
+            "id": "quant-data-interpretation",
+            "name": "Advanced Caselet & Matrix DI",
+            "canonical_id": "quant_data_interpretation",
+            "estimated_hours": 18,
+            "subtopics": [
+              "Missing data tables, Radar/Bubble charts, Multi-set Venns"
+            ]
+          },
+          {
+            "id": "reasoning-puzzles",
+            "name": "Logical Puzzles & Game Theory",
+            "canonical_id": "reasoning_puzzles",
+            "estimated_hours": 20,
+            "subtopics": [
+              "Tournaments, Truth-Liar puzzles, Scheduling, Matrix arrangement, Routes & Networks"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "qa",
+        "name": "Quantitative Aptitude (QA)",
+        "weightage": "22 Questions (66 Marks)",
+        "topics": [
+          {
+            "id": "quant-number-system",
+            "name": "Number Systems & Base Theory",
+            "canonical_id": "quant_number_system",
+            "estimated_hours": 12,
+            "subtopics": [
+              "Remainders, Euler totient, Base conversions, Factors"
+            ]
+          },
+          {
+            "id": "quant-percentage",
+            "name": "Arithmetic (Percentages, Profit-Loss)",
+            "canonical_id": "quant_percentage",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Percentages, Profit & Loss, Simple/Compound Interest"
+            ]
+          },
+          {
+            "id": "quant-ratio-proportion",
+            "name": "Ratio, Mixtures & Alligations",
+            "canonical_id": "quant_ratio_proportion",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Replacement problems, Weighted averages"
+            ]
+          },
+          {
+            "id": "quant-time-work",
+            "name": "Time-Work & Pipes-Cisterns",
+            "canonical_id": "quant_time_work",
+            "estimated_hours": 8,
+            "subtopics": [
+              "Work efficiencies, Alternative pipes"
+            ]
+          },
+          {
+            "id": "quant-time-speed-distance",
+            "name": "Time-Speed-Distance & Races",
+            "canonical_id": "quant_time_speed_distance",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Circular tracks, Escalators, Relative speed"
+            ]
+          },
+          {
+            "id": "quant-algebra",
+            "name": "Algebra & Functions",
+            "canonical_id": "quant_algebra",
+            "estimated_hours": 16,
+            "subtopics": [
+              "Quadratic equations, Logarithms, Modulus, Inequalities, Functions & Graphs, Progressions (AP/GP/HP)"
+            ]
+          },
+          {
+            "id": "quant-geometry",
+            "name": "Geometry & Mensuration",
+            "canonical_id": "quant_geometry",
+            "estimated_hours": 14,
+            "subtopics": [
+              "Triangles, Circles, Polygons, Coordinate Geometry, Trigonometry"
+            ]
+          },
+          {
+            "id": "quant-probability",
+            "name": "Permutation, Combination & Probability",
+            "canonical_id": "quant_probability",
+            "estimated_hours": 10,
+            "subtopics": [
+              "Combinatorics, Bayes theorem, Probability distributions"
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "min_education": "Graduate",
+      "allowed_streams": [
+        "all"
+      ],
+      "min_percentage": 50,
+      "min_age": 20,
+      "max_age": 99,
+      "special_conditions": "Bachelor's Degree with at least 50% marks (45% for SC/ST/PwD). Final year students also eligible."
+    },
+    "age_requirements": "No age limit",
+    "application_information": "Annual exam conducted in late November. Online registration via iimcat.ac.in.",
+    "application_deadline": "2026-09-13",
+    "exam_date": "2026-11-29",
+    "official_source": "https://iimcat.ac.in",
+    "syllabus_source": "IIM CAT Official Information Guide",
+    "data_status": "VERIFIED"
+  }
+]
